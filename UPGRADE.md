@@ -1,5 +1,25 @@
 # Upgrade Guide
 
+## Upgrading to 1.3.1 (Laravel 13)
+
+### Changes
+
+Laravel Cashier Stripe Connect 1.3.1 adds support for Laravel 13. No code changes are required — this is a dependency constraint update only.
+
+### Upgrade Steps
+
+Update your dependencies:
+
+```bash
+composer update lanos/laravel-cashier-stripe-connect
+```
+
+### Compatibility
+
+- Laravel Cashier: ^16.0
+- PHP: ^8.3|^8.4
+- Laravel: ^9.0|^10.0|^11.0|^12.0|^13.0
+
 ## Upgrading to 1.3.0 (Cashier 16.x)
 
 ### Major Changes
