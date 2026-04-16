@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.1] - 2026-04-16
+
+### Added
+- Support for Laravel 13 (illuminate/* ^13.0)
+
 ## [1.3.0] - 2025-11-18
 
 ### Added
